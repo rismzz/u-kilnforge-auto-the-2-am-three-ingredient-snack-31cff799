@@ -27,7 +27,11 @@ Gate: /output/entry.txt UTF-8, 1–600 karakter.
 
 - Repo: https://github.com/rismzz/u-kilnforge-auto-the-2-am-three-ingredient-snack-31cff799
 - HEAD final = commit STATUS.md terakhir (lihat laporan builder / git log).
-- Bundle: bundle.tar.gz di direktori entri (tidak ter-commit).
-- Kit check: dicatat di laporan builder; agen utama re-bundle
-  --muse-usage bila thinking_priced gagal.
+- Bundle: bundle.tar.gz di direktori entri (tidak ter-commit),
+  sha256 22f6d2befa245b45bb35919d170bb5bbf73194158b2c25650a8bb24817775a3a.
+- Kit check (kit terbaru /tmp): 14 passed, 1 failed, 5 skipped,
+  5 checked at submission; satu-satunya FAIL thinking_priced
+  (0 usage rows sesi builder — agen utama re-bundle --muse-usage
+  setelah sesi builder selesai). thinking_reproduces 64.5% (40/62) PASS,
+  transcripts_run_record PASS, thinking_revised PASS.
 - TIDAK ADA submit yang dijalankan (dilarang untuk builder).
